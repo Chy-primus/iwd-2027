@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lift as you climb | International Women's Day 2027</title>
+<meta name="description" content="Register for our International Women's Day event, Saturday 13 March 2027. Bring someone with you.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2b0f3f;--violet:#6b2d8f;--gold:#f2b632;--paper:#fbf7f1;--ink:#1f1628;--muted:#665a70;--line:#d9cfe0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 "Work Sans",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0 0 .5em}
+header{background:var(--plum);color:#fff;padding:56px 0 0;overflow:hidden}
+.date{color:var(--gold);font-weight:600;margin:0 0 18px}
+h1{font-size:clamp(3.2rem,11vw,7.5rem);font-weight:800;letter-spacing:-.02em}
+h1 span{display:block}
+h1 span:nth-child(2){padding-left:.5em;font-style:italic;font-weight:600}
+h1 span:nth-child(3){padding-left:1em;color:var(--gold)}
+.lead{font-size:1.25rem;max-width:30ch;margin:0 0 28px}
+.btn{display:inline-block;border:0;border-radius:4px;background:var(--gold);color:var(--plum);font:600 1.05rem "Work Sans",system-ui,sans-serif;padding:14px 28px;text-decoration:none;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+header :focus-visible{outline-color:#fff}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);align-items:end;height:120px;margin-top:40px}
+.steps i{background:var(--violet)}
+.steps i:nth-child(1){height:16%}.steps i:nth-child(2){height:32%}.steps i:nth-child(3){height:48%}
+.steps i:nth-child(4){height:64%}.steps i:nth-child(5){height:82%}.steps i:nth-child(6){height:100%;background:var(--gold)}
+section{padding:64px 0}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);color:var(--plum)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+dl{margin:0;border-top:2px solid var(--plum)}
+dl div{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+dt{width:90px;font-weight:600;flex:none}dd{margin:0}
+#register{background:#fff;border-top:6px solid var(--gold)}
+form{max-width:640px}
+fieldset{border:0;padding:0;margin:0 0 32px;min-width:0}
+legend{font:600 1.4rem Fraunces,Georgia,serif;color:var(--plum);padding:0;margin-bottom:12px}
+label{display:block;font-weight:500;margin:14px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid #8f8199;border-radius:4px;background:#fff;color:var(--ink)}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400}
+.check input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--violet)}
+.hint{color:var(--muted);font-size:.92rem;margin:4px 0}
+#guest{border-left:4px solid var(--gold);padding-left:18px;margin-top:8px}
+[hidden]{display:none!important}
+.hp{position:absolute;left:-9999px}
+#status{font-weight:600;margin-top:16px}
+#done{border:3px solid var(--plum);border-radius:6px;padding:28px;max-width:640px}
+footer{background:var(--plum);color:#fff;padding:32px 0;font-size:.95rem}
+@media(max-width:720px){.two{grid-template-columns:1fr;gap:24px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="date">International Women's Day · Saturday 13 March 2027</p>
+    <h1><span>Lift</span> <span>as you</span> <span>climb</span></h1>
+    <p class="lead">Bring someone with you every time you rise.</p>
+    <a class="btn" href="#register">Register now</a>
+    <div class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap two">
+    <div>
+      <h2>A promise, kept forward</h2>
+      <p>Our theme comes from <strong>“Lifting As We Climb”</strong>, the 1896 motto of the National Association of Colored Women, led by Mary Church Terrell.</p>
+      <p>Black American women fighting for the vote and civil rights promised to pull others up as they rose.</p>
+      <p>In 2027, we keep that promise for the next woman in tech.</p>
+    </div>
+    <div>
+      <h2>The day</h2>
+      <dl>
+        <div><dt>Date</dt><dd>Saturday 13 March 2027</dd></div>
+        <div><dt>Time</dt><dd>To be announced</dd></div>
+        <div><dt>Venue</dt><dd>To be announced</dd></div>
+        <div><dt>Bring</dt><dd>Someone you want to lift: a colleague, a student, a friend thinking about tech.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="register">
+  <div class="wrap">
+    <h2>Save your place</h2>
+    <form id="form">
+      <fieldset>
+        <legend>About you</legend>
+        <label for="name">Full name</label>
+        <input id="name" name="name" autocomplete="name" required maxlength="100">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required maxlength="150">
+        <label for="role">Where are you in your climb? (optional)</label>
+        <select id="role" name="role">
+          <option value="">Choose one</option>
+          <option>Student</option><option>Changing career into tech</option><option>Early career</option>
+          <option>Mid career</option><option>Senior or leadership</option><option>Ally or supporter</option>
+        </select>
+        <label for="org">Company, school or community (optional)</label>
+        <input id="org" name="organisation" autocomplete="organization" maxlength="150">
+      </fieldset>
+
+      <fieldset>
+        <legend>Bring someone with you</legend>
+        <label class="check"><input type="checkbox" id="bringing" name="bringing" value="Yes"> <span>I'm bringing a guest</span></label>
+        <div id="guest" hidden>
+          <label for="gname">Guest's name</label>
+          <input id="gname" name="guest_name" maxlength="100">
+          <label for="gemail">Guest's email (optional)</label>
+          <input id="gemail" name="guest_email" type="email" maxlength="150">
+          <p class="hint">Please check they're happy for you to share their details.</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>So everyone can take part</legend>
+        <label for="access">Access or dietary needs (optional)</label>
+        <textarea id="access" name="needs" rows="3" maxlength="500"></textarea>
+        <label for="promise">One way you'll lift another woman this year (optional)</label>
+        <textarea id="promise" name="promise" rows="3" maxlength="500"></textarea>
+      </fieldset>
+
+      <label class="check"><input type="checkbox" name="consent" value="Yes" required> <span>I agree that the organisers may store these details, including any access needs, to run this event.</span></label>
+      <div class="hp" aria-hidden="true"><label>Leave empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p><button class="btn" id="send" type="submit">Register</button></p>
+      <p id="status" role="status"></p>
+    </form>
+    <div id="done" tabindex="-1" hidden>
+      <h2>You're on the list</h2>
+      <p id="doneText"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Lift as you climb · International Women's Day · 13/03/2027</div></footer>
+
+<script>
+// Paste your Google Apps Script web app URL between the quotes.
+const ENDPOINT = "";
+
+const $ = id => document.getElementById(id);
+const form = $("form"), bringing = $("bringing");
+
+function syncGuest(){
+  $("guest").hidden = !bringing.checked;
+  $("gname").required = bringing.checked;
+}
+bringing.addEventListener("change", syncGuest);
+syncGuest();
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const data = new URLSearchParams(new FormData(form));
+  if (!bringing.checked) { data.delete("guest_name"); data.delete("guest_email"); }
+  if (!ENDPOINT) {
+    $("status").textContent = "Preview only: registration isn't connected yet, so nothing has been saved.";
+    return;
+  }
+  $("send").disabled = true;
+  $("status").textContent = "Sending…";
+  try {
+    const res = await fetch(ENDPOINT, {method:"POST", body:data});
+    const out = await res.json();
+    if (!out.ok) throw new Error();
+    $("doneText").textContent = "Thank you, " + data.get("name") + ". We've saved your place" +
+      (bringing.checked ? " and one for " + data.get("guest_name") : "") + ". See you on 13 March 2027.";
+    form.hidden = true;
+    $("done").hidden = false;
+    $("done").focus();
+  } catch {
+    $("status").textContent = "We couldn't confirm your registration. Please check your connection and try again.";
+    $("send").disabled = false;
+  }
+});
+</script>
+</body>
+</html>
